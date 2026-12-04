@@ -91,10 +91,10 @@
       "ssr_es": 2592
     },
     "eur": {
-      "sr_bi": 4712.503525,
-      "sr_es": 0,
-      "ssr_bi": 0,
-      "ssr_es": 0
+      "sr_bi": 3770,
+      "sr_es": 2820,
+      "ssr_bi": 2300,
+      "ssr_es": 2260
     }
   },
   "erp_sf": {
@@ -105,10 +105,10 @@
       "ssr_es": 2592
     },
     "eur": {
-      "sr_bi": 4712.503525,
-      "sr_es": 0,
-      "ssr_bi": 0,
-      "ssr_es": 0
+      "sr_bi": 3770,
+      "sr_es": 2820,
+      "ssr_bi": 3140,
+      "ssr_es": 2260
     }
   },
   "erp_oracle": {
@@ -119,10 +119,10 @@
       "ssr_es": 2160
     },
     "eur": {
-      "sr_bi": 3925.002825,
-      "sr_es": 0,
-      "ssr_bi": 0,
-      "ssr_es": 0
+      "sr_bi": 3140,
+      "sr_es": 2260,
+      "ssr_bi": 2510,
+      "ssr_es": 1880
     }
   },
   "erp_d365": {
@@ -133,10 +133,10 @@
       "ssr_es": 2592
     },
     "eur": {
-      "sr_bi": 4712.503525,
-      "sr_es": 0,
-      "ssr_bi": 0,
-      "ssr_es": 0
+      "sr_bi": 3770,
+      "sr_es": 2820,
+      "ssr_bi": 3140,
+      "ssr_es": 2260
     }
   },
   "erp_odoo": {
